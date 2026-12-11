@@ -11,8 +11,16 @@
 
 
 
-
 <div align="center"><img width="250" height="250" alt="4839" src="https://github.com/user-attachments/assets/6b9a6058-4652-488c-9174-f92834be21d2" />
  <h1 align="center">vyn  . esper</h1>
 
- still a wip yep yep
+ <h1 align="left">read me!!</h1>
+
+
+
+
+<div align="center">
+ 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F3FF7&width=435&lines=basic+dni+criteria)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=26F725&width=435&lines=apologetic%2C+iwec)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C14&width=435&lines=gmt+timezone)](https://git.io/typing-svg)
