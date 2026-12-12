@@ -24,6 +24,7 @@
 <details>
  <summary>🦴</summary>
 
+
  
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F3FF7&width=435&lines=basic+dni+criteria)](https://git.io/typing-svg)
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=26F725&width=435&lines=apologetic%2C+iwec)](https://git.io/typing-svg)
@@ -31,3 +32,7 @@
 </details>
 
 [ata](https://pebbleyayy.atabook.org/) , [straw](https://pebbleirl.straw.page/).
+
+
+<details>
+ <summary>stickers and stamps</summary>
