@@ -26,4 +26,4 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C14&width=435&lines=gmt+timezone)](https://git.io/typing-svg)
 
 
-[ata](https://pebbleyayy.atabook.org/) [straw](https://pebbleirl.straw.page/).
+[ata](https://pebbleyayy.atabook.org/) , [straw](https://pebbleirl.straw.page/).
